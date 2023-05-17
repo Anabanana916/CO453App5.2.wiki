@@ -1,19 +1,10 @@
 # Game Description
 
-This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.
+This is an extention of our game from first semester, "En Pisee's Excellent Adventure". The goal being that we turn it from a text based choose-your-own-adventure RPG to a visual game in the style of Pokemon opening cutscenes, Undertale combat and dialouge sections and Henry Stickmen style choose-your-own-adventure style gameplay. Making use of minimalist visuals and a GUI for users to select their choices, this should make the game more visually interactive for the player as opposed to the theatre of the mind game play from the initial text based game.
 
-The app can be developed using C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox. This video [The Best Games Made with MonoGame](https://www.youtube.com/watch?v=0S8pixXWqD0&ab_channel=AskGamedev) is a good introduction to the history of MonoGame.
+The visuals are going to be minimalist to mimic DnD games where the players have a Dungeon/ Game Master (DM/ GM) who describes the game to the play to make their choices. En Pisee acting as the DM. Whilst En Pisee narrates the game, they simply react to the play through posture and facial expressions. However, if the player gets the "WTF" ending, more visuals will occur. Namely, the use of the bomb will cause an explosion in the distance and lighting the scene. Then, when the player attacks En Pisee, they will be set alight. Hopefully giving the game shock value since this is the only time there are visuals besides just En Pisee in the game. Otherwise, the game is wholly narrated by En Pisee.
 
-If you are working on a Mac with IOS please watch the first 7 minutes of [Getting Started with MonoGame using Visual Studio for Mac](https://www.youtube.com/watch?v=Hxo9A0-qcVo&ab_channel=TheDarksideofMonoGame)
-
-[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)
-
-Take a copy if this wiki page and come back from Easter with a selected game outline including a general description of the game and a list of specific features that match the original user requirements.
-
-You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this
-[App05 MonoGame Template created by Derek and Andrei by clicking on the Use this Template Button](https://github.com/BNU-CO453/App05MonoGame) or
-[App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
-[Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
+The players will see En Pisee on the screen, narrating the game. There will also be text boxes on the top of the screen for En Pisee's dialogue and descriptions, a UI for the player to click buttons to make their choices as well as displaying their choice of weapon and any items they pick up.
 
 # MonoGame
 
