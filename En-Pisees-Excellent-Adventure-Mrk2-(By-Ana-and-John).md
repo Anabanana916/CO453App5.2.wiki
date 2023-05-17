@@ -54,9 +54,11 @@ This instance of the game was early development. This was just to test a super b
 
 ![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/ca757832-0f32-4e8e-af37-1e0681d830f7)
 
+This is the opening screen of the game. Depicting most of the area the player will be lead around in the game. Showing a minimalist, black and white design. As this was an early test, the start button is simply a picture called "Option 1" which I used as a place holder for the time being.
 
 ![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/be1db230-ad29-45a3-a84f-a5fca0715df3)
 
+This is the introduction of the game. Simply showing En Pisee and a very rough draught of the UI. En Pisee stands in the middle, an the options the player gets to select are on the bottom of the screen.
 
 ![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/9702ca0f-ada3-4611-8ea1-625bacbcb24d)
 
