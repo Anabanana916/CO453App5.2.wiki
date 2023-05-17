@@ -62,9 +62,11 @@ This is the introduction of the game. Simply showing En Pisee and a very rough d
 
 ![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/9702ca0f-ada3-4611-8ea1-625bacbcb24d)
 
+Here, the player has now obtained an item which displays at the bottom of the screen. The options also can change depending on the senario if the players have fewer than four options to select.
 
 ![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/ba2e36f1-13c5-486c-86e3-0420608c7261)
 
+Here, both the player's item and weapon displays next to the player options. You can also see, throughout these images, En Pisee's pose changes. Seemingly reacting to the player and the situation.
 
 # Example Finished Game
 
@@ -77,7 +79,7 @@ This is the introduction of the game. Simply showing En Pisee and a very rough d
 
 The student should add five limitations or useful extensions that could be added to the application
 
-    Improvement, Extension or limitation
+Due to time restraints, we were unable to get the full features we wanted from the intial game translated across to Greenfoot. We wanted to have all of the endings in the game but were unable to get this feature to work how we wanted. If we had more time, we would have looked to have adjusted the method we had to link to senarios to either allow the weapon choice to have the original impact on the game. The weapons could have had an assigned value which could be carried across the game until the dragon encounter which would impact the options available to the player. Allowing the player to go down the route they want to get the ending they want.
     Improvement, Extension or limitation
     Improvement, Extension or limitation
     Improvement, Extension or limitation
