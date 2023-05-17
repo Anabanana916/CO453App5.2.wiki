@@ -6,34 +6,28 @@ The visuals are going to be minimalist to mimic DnD games where the players have
 
 The players will see En Pisee on the screen, narrating the game. There will also be text boxes on the top of the screen for En Pisee's dialogue and descriptions, a UI for the player to click buttons to make their choices as well as displaying their choice of weapon and any items they pick up.
 
-# MonoGame
+# Greenfoot
 
-# General Game Requirements
-
-The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks. The deadline is Week 11
-
-The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features. You can use other languages such as Java or Python.
+For simplicity's sake. We are porting over the code from our first game into Greenfoot and addapting it to function as visual game. It makes it easier than recoding the entire game into a new language and still gives us the capability to turn the game into graphics based game and not a text based game. We can use Greenfoot's capabilities to create scenes in the world and buttons, En Pisee and other elements as actors. 
 
 ## Basic Features
 
-    The player can move a character around the screen to accomplish some objective.
-    Other moving objects/characters will try to stop the player accomplishing their objective.
-    As the player proceeds their score can be increased by certain acts.
-    As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-    There should be graphical setting or background for the game.
+1. The player can interact with the game using buttons.
+2. The proceeds through a story based game and can reach one of two endings.
+3. Player can use a special item at a certain time to get a special interaction.
+4. Selecting the wrong option will cause a gameover.
+5. Player can restart the game if they get a game over.
+6. Player can select their weapon which displays in the UI.
+7. Player's item will display in the UI.
+8. The game has music.
 
-## Advanced Features
+## Optional Features
 
-    The game contains fixed objects such as walls, trees, rocks.
-    The game should contain collision detection between the player object and other objects
-    Some of the moving characters are animated.
-    The game contains projectiles
-    The game can spawn enemies
+If we have the time, we would like to implement these features:
 
-## Outstanding Features
+1. The player's weapon choice will affect the ending
+2. The dragon battle choices will be timed and if the player 
 
-    The game contains sound effects and music
-    The game demonstrates outstanding game play
 
 # Game Analysis & Design
 
@@ -46,7 +40,7 @@ This must be created before coding starts and you tutor should mark it before yo
 
 ## Game Class Diagram
 
-## Game Class and Controllers: This must be reverse engineered after coding is completed
+Game Class and Controllers: This must be reverse engineered after coding is completed
 
 ## Game Class Diagram
 
@@ -54,13 +48,28 @@ This must be created before coding starts and you tutor should mark it before yo
 
 ## Game Testing
 
-## Example Finished Game
+### Initial Game Test
 
-# Andrei's 3rd Game
+This instance of the game was early development. This was just to test a super basic UI set up, En Pisee as an actor, super basic buttons, display player's weapon and item.
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/ca757832-0f32-4e8e-af37-1e0681d830f7)
+
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/be1db230-ad29-45a3-a84f-a5fca0715df3)
+
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/9702ca0f-ada3-4611-8ea1-625bacbcb24d)
+
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/ba2e36f1-13c5-486c-86e3-0420608c7261)
+
+
+# Example Finished Game
 
 ## Screen Shots
 
 *At least 4 screen shots Game start, middle and end A live demonstration or video of winning the game A live demonstration or video example of loosing the game
+
 
 # Evaluation
 
