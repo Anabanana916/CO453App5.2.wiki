@@ -40,7 +40,9 @@ This must be created before coding starts and you tutor should mark it before yo
 
 ## Game Class Diagram
 
-Game Class and Controllers: This must be reverse engineered after coding is completed
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/c200fbf3-ff35-41d1-bb43-d19d799a700f)
+
+Note: The reason we have said main - gameover is due to their being multiple stages. Since there are a large amount, we have used a dash to state there are a range of stages to save on space and make the diagram less cluttered.
 
 ## Game Testing
 
