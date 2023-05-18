@@ -42,10 +42,6 @@ This must be created before coding starts and you tutor should mark it before yo
 
 Game Class and Controllers: This must be reverse engineered after coding is completed
 
-## Game Class Diagram
-
-## Sprites Inheritance: This must be reverse engineered after coding is completed
-
 ## Game Testing
 
 ### Initial Game Test
