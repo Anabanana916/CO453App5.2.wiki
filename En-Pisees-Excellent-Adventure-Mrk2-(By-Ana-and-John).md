@@ -33,10 +33,9 @@ If we have the time, we would like to implement these features:
 
 ## Game Use Case Diagram
 
-This must include all the proposed features, your tutor must mark it in week 11 before coding starts
-Use Case Descriptions
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/616527d0-c8de-4ac0-a90a-399d5fd15a60)
 
-This must be created before coding starts and you tutor should mark it before you start coding in week 11
+Note: This game is intended to work as the player works through to the end of the game and then can restart if they want. Only some of the stages link to the gameover screen and when the player reaches the gameover screen, they restart back at the beginning.
 
 ## Game Class Diagram
 
