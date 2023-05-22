@@ -65,12 +65,16 @@ Here, the player has now obtained an item which displays at the bottom of the sc
 
 Here, both the player's item and weapon displays next to the player options. You can also see, throughout these images, En Pisee's pose changes. Seemingly reacting to the player and the situation.
 
-### Music
+### Sound
 
 ![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/99877fa3-288b-404c-8363-fe9015309435)
 
 Here, I added music which plays when the player starts the intro screen. Which plays throughout the game. However, the issue is that when the player gets a gameover and goes back to this page, the music plays again and you have two instances of the music playing. 
 # Example Finished Game
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/61e882a1-144e-4b7e-8e8f-02120d913928)
+
+Here, I added a noise so when a player presses a button, it makes a sound. I tried to impliment this in the actor itself but it didn't seem to work. So I copied the sound code across each button in the game. Whilst being a lot of added code which could be simplified, this was the simpliest solution for the time I had left.
 
 ## Screen Shots
 
