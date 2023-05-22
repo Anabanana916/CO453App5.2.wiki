@@ -65,6 +65,11 @@ Here, the player has now obtained an item which displays at the bottom of the sc
 
 Here, both the player's item and weapon displays next to the player options. You can also see, throughout these images, En Pisee's pose changes. Seemingly reacting to the player and the situation.
 
+### Music
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/99877fa3-288b-404c-8363-fe9015309435)
+
+Here, I added music which plays when the player starts the intro screen. Which plays throughout the game. However, the issue is that when the player gets a gameover and goes back to this page, the music plays again and you have two instances of the music playing. 
 # Example Finished Game
 
 ## Screen Shots
@@ -77,7 +82,13 @@ This is the opening page of the game with updated start button. Additionally, th
 
 This is the introduction page to the game. All of the buttons are now in consistent positions and the UI has been updated so everything is seperated. Making it easier for players to focus on certain sections. Additionally, music begins to play on this screen now.
 
-*At least 4 screen shots Game start, middle and end A live demonstration or video of winning the game A live demonstration or video example of loosing the game
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/67f442fa-d563-47c8-8397-d1d2055048ee)
+
+Here, the player has now aquired their weapon and item which is now displayed on the bottom menu.
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/4e991875-a05b-46c7-8863-cfb810318339)
+
+This is the updated gameover screen. Simply a message and a menu button.
 
 
 # Evaluation
