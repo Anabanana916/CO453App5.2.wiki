@@ -69,6 +69,14 @@ Here, both the player's item and weapon displays next to the player options. You
 
 ## Screen Shots
 
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/f5bb8c94-b0a6-4482-b065-c7c0749aa41d)
+
+This is the opening page of the game with updated start button. Additionally, the button now makes a sound when clicked (as do all buttons in game).
+
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/fefb3e97-1d45-43e6-8e0f-ab975e5b8434)
+
+This is the introduction page to the game. All of the buttons are now in consistent positions and the UI has been updated so everything is seperated. Making it easier for players to focus on certain sections. Additionally, music begins to play on this screen now.
+
 *At least 4 screen shots Game start, middle and end A live demonstration or video of winning the game A live demonstration or video example of loosing the game
 
 
