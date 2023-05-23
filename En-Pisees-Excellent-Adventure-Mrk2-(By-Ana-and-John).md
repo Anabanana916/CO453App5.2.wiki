@@ -108,8 +108,8 @@ Due to time restraints, we were unable to get the full features we wanted from t
 
 The visuals are limited due to not being able to get certain endings. The WTF ending and the bomb interaction were meant to have special interactions where the visuals have more detail. Namely being the explosion from the bomb and a unique gameover screen whilst the WTF ending build up has the bomb going off, the town being on fire and the player killing En Pisee and having a large impact on the player due to the minimalistic style for the rest of the game. Since we had issues resolving the multiple endings, the visuals remain fairly limited. However, the do fill their role of looking like a typical pixely RPG game like Undertale and the cut scenes from early pokemon games. So the visuals work, but are limited in what they were meant to achieve.
 
-    Improvement, Extension or limitation
-Fail/ death counter
+Something fun that could have been added is a fail/ death counter. Instead of the game be "reach the end", it could show the player what paths they have taken, which endings they have achieved and how many times they have died attempting to get to said endings. Using a for each loop or if statements, we could note when a player dies or reaches a certain milestone. Which then adds to a counter which displays either stages the player reached, endings achieved and a score of their deaths. This also makes the game more player friendly and hints at the possability of multiple endings instead of making the player have to guess and find out.
+
     Improvement, Extension or limitation
 
     Improvement, Extension or limitation
