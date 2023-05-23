@@ -71,6 +71,10 @@ Here, both the player's item and weapon displays next to the player options. You
 
 Here, I added music which plays when the player starts the intro screen. Which plays throughout the game. However, the issue is that when the player gets a gameover and goes back to this page, the music plays again and you have two instances of the music playing. 
 
+![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/d7949670-b0c1-454c-90dc-8b668051b824)
+
+After hopping on a call, we were able to find a method to play the music throughout the game without looping errors. If the music isn't playing, this starts the loop.
+
 ![image](https://github.com/Anabanana916/CO453App5.2/assets/114746439/61e882a1-144e-4b7e-8e8f-02120d913928)
 
 Here, I added a noise so when a player presses a button, it makes a sound. I tried to impliment this in the actor itself but it didn't seem to work. So I copied the sound code across each button in the game. Whilst being a lot of added code which could be simplified, this was the simpliest solution for the time I had left.
@@ -101,7 +105,12 @@ This is the updated gameover screen. Simply a message and a menu button.
 The student should add five limitations or useful extensions that could be added to the application
 
 Due to time restraints, we were unable to get the full features we wanted from the intial game translated across to Greenfoot. We wanted to have all of the endings in the game but were unable to get this feature to work how we wanted. If we had more time, we would have looked to have adjusted the method we had to link to senarios to either allow the weapon choice to have the original impact on the game. The weapons could have had an assigned value which could be carried across the game until the dragon encounter which would impact the options available to the player. Allowing the player to go down the route they want to get the ending they want.
+
+The visuals are limited due to not being able to get certain endings. The WTF ending and the bomb interaction were meant to have special interactions where the visuals have more detail. Namely being the explosion from the bomb and a unique gameover screen whilst the WTF ending build up has the bomb going off, the town being on fire and the player killing En Pisee and having a large impact on the player due to the minimalistic style for the rest of the game. Since we had issues resolving the multiple endings, the visuals remain fairly limited. However, the do fill their role of looking like a typical pixely RPG game like Undertale and the cut scenes from early pokemon games. So the visuals work, but are limited in what they were meant to achieve.
+
     Improvement, Extension or limitation
+Fail/ death counter
     Improvement, Extension or limitation
+
     Improvement, Extension or limitation
-    Improvement, Extension or limitation
+
