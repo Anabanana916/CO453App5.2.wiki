@@ -45,6 +45,14 @@ Note: The reason we have said main - gameover is due to their being multiple sta
 
 ## Game Testing
 
+| Test Case ID | Description |           Input          |     Expected Output    |     Actual Output    | Pass/Fail |
+|--------------|-------------|--------------------------|------------------------|----------------------|-----------|
+|       1      | Functional  |  follow main game story  | game progesses normaly |game progesses normaly|    Pass   |
+|       2      |    Error    |press everything on screen| game funtions normaly  |   funtions normaly   |    Pass   |
+|       3      | Performance |  attempt to crash game   | game funtions normaly  |   funtions normaly   |    Pass   |
+
+
+
 ### Initial Game Test
 
 This instance of the game was early development. This was just to test a super basic UI set up, En Pisee as an actor, super basic buttons, display player's weapon and item.
@@ -110,7 +118,7 @@ The visuals are limited due to not being able to get certain endings. The WTF en
 
 Something fun that could have been added is a fail/ death counter. Instead of the game be "reach the end", it could show the player what paths they have taken, which endings they have achieved and how many times they have died attempting to get to said endings. Using a for each loop or if statements, we could note when a player dies or reaches a certain milestone. Which then adds to a counter which displays either stages the player reached, endings achieved and a score of their deaths. This also makes the game more player friendly and hints at the possability of multiple endings instead of making the player have to guess and find out.
 
-    Improvement, Extension or limitation
+A good imrovment would be to get the game to have more of its original features such as having the different weapons determine what kind of ending you have, or if you wait by the cliff for long enogh Enpisee just takes you up.
 
-    Improvement, Extension or limitation
+A limitation of the game is that when you fail you have to go all the way back to the begining.
 
